@@ -1,4 +1,4 @@
-# Medical Monitoring and Alerting (JAVA0
+# Medical Monitoring and Alerting (JAVA)
 A robust Java-based tool designed to create alerts and notify nurses at a medical facility.
 
 ## Features
